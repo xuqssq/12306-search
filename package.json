@@ -1,0 +1,16 @@
+{
+  "name": "12306-search",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "git@github.com:xuqssq/12306-search.git",
+  "author": "qian <xuqssq@163.com>",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "socks-proxy-agent": "^8.0.5",
+    "undici": "^7.20.0"
+  }
+}
